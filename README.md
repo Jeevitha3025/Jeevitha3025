@@ -30,7 +30,7 @@ CSBS student at BMS Institute of Technology and Management. I build products tha
 | Project | What it does | Stack | Status |
 |---|---|---|---|
 | [🌾 KrishiVerse](https://github.com/Jeevitha3025/Krishiverse) | Gamified AgriTech — AI crop advice, market prices, quest learning for Indian farmers | React · TypeScript · Gemini Vision · Firebase · Node.js | [🟢 Live](https://krishiverse-ronz.onrender.com) |
-| [🤱 Maahyu](https://github.com/Jeevitha3025/ProjectMaahyu) | AI maternal wellness — GAD-7/PHQ-9 screening, Gemini chatbot, peer community | React · TypeScript · Gemini API · Python · Tailwind | [🟢 Live](https://projectmaahyu.onrender.com) |
+| [🤱 Maahyu](https://github.com/Jeevitha3025/ProjectMaahyu) | AI maternal wellness — GAD-7/PHQ-9 screening, Gemini chatbot, peer community | React · TypeScript · Gemini API · Python · Tailwind | [🟢 Live](https://maahyu.onrender.com) |
 | [🏥 Smart RCM](https://github.com/Jeevitha3025/RCM) | Predictive healthcare revenue cycle — XGBoost + SHAP claim denial prevention | Python · XGBoost · SHAP · Django REST · React | [🟢 Live](https://smart-rcm.onrender.com) |
 | [🧠 RAG Chatbot](https://github.com/Jeevitha3025/RAG-Chatbot) | Retrieval-Augmented Generation system for grounded, context-aware answers | Python · LangChain · Vector DB · LLM | In dev |
 | [🍽️ Food Ordering · SQL](https://github.com/Jeevitha3025/food-ordering-sql) | College canteen ordering system on MySQL | Python · MySQL · HTML/CSS | Complete |
